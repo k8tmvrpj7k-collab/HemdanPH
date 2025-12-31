@@ -1,0 +1,909 @@
+/* ========== MODERN UI REDESIGN ========== */
+/* This file enhances the UI without affecting functionality or data */
+
+/* ========== GLOBAL ENHANCEMENTS ========== */
+:root{
+  --modern-accent: #6366f1;
+  --modern-accent-hover: #4f46e5;
+  --modern-accent-light: rgba(99, 102, 241, 0.1);
+  --modern-border: rgba(255, 255, 255, 0.1);
+  --modern-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --modern-shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+  --modern-radius: 12px;
+  --modern-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ========== HEADER REDESIGN ========== */
+.app-header{
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  height: 70px !important;
+}
+
+body.theme-dark .app-header{
+  background: rgba(22, 27, 34, 0.8) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.app-header::before{
+  display: none !important;
+}
+
+.app-logo{
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.header-system-name{
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: var(--text) !important;
+}
+
+.header-system-subtitle{
+  font-size: 11px !important;
+  opacity: 0.6 !important;
+}
+
+.header-branch-btn{
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  border: none !important;
+  padding: 10px 20px !important;
+  border-radius: 20px !important;
+  font-weight: 500 !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3) !important;
+  transition: var(--modern-transition) !important;
+}
+
+.header-branch-btn:hover{
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4) !important;
+}
+
+.header-icon-btn,
+.header-lang-btn,
+.header-theme-btn{
+  background: rgba(99, 102, 241, 0.08) !important;
+  border: 1px solid rgba(99, 102, 241, 0.15) !important;
+  border-radius: 10px !important;
+  transition: var(--modern-transition) !important;
+}
+
+.header-icon-btn:hover,
+.header-lang-btn:hover,
+.header-theme-btn:hover{
+  background: rgba(99, 102, 241, 0.15) !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+  transform: translateY(-2px) !important;
+}
+
+.header-menu-toggle{
+  background: rgba(99, 102, 241, 0.08) !important;
+  border: 1px solid rgba(99, 102, 241, 0.15) !important;
+  border-radius: 10px !important;
+  padding: 10px !important;
+  transition: var(--modern-transition) !important;
+}
+
+.header-menu-toggle:hover{
+  background: rgba(99, 102, 241, 0.15) !important;
+}
+
+/* ========== SIDEBAR REDESIGN ========== */
+.app-sidebar{
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  border-right: 1px solid rgba(0, 0, 0, 0.06) !important;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.03) !important;
+  width: 260px !important;
+  padding: 20px 16px !important;
+}
+
+body.theme-dark .app-sidebar{
+  background: rgba(22, 27, 34, 0.95) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.app-sidebar::after{
+  display: none !important;
+}
+
+.sidebar-brand{
+  padding: 16px 12px !important;
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%) !important;
+  margin-bottom: 20px !important;
+  border: 1px solid rgba(99, 102, 241, 0.15) !important;
+}
+
+.mini-logo{
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: white !important;
+  font-weight: 700 !important;
+  font-size: 18px !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3) !important;
+}
+
+.sidebar-title-main{
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: var(--text) !important;
+}
+
+.sidebar-title-sub{
+  font-size: 11px !important;
+  opacity: 0.6 !important;
+}
+
+.sidebar-group{
+  background: transparent !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  border-radius: 12px !important;
+  padding: 6px !important;
+  margin-bottom: 8px !important;
+  box-shadow: none !important;
+  transition: var(--modern-transition) !important;
+}
+
+body.theme-dark .sidebar-group{
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.sidebar-group:hover{
+  background: rgba(99, 102, 241, 0.05) !important;
+  border-color: rgba(99, 102, 241, 0.2) !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.1) !important;
+}
+
+.sidebar-group.open{
+  background: rgba(99, 102, 241, 0.08) !important;
+  border-color: rgba(99, 102, 241, 0.25) !important;
+}
+
+.sidebar-group-header{
+  background: transparent !important;
+  border-radius: 10px !important;
+  padding: 12px 10px !important;
+  font-weight: 500 !important;
+  transition: var(--modern-transition) !important;
+}
+
+.sidebar-group-header::before{
+  background: rgba(99, 102, 241, 0.1) !important;
+  border-radius: 10px !important;
+}
+
+.sidebar-group-header:hover{
+  background: rgba(99, 102, 241, 0.1) !important;
+  transform: none !important;
+}
+
+.sidebar-icon{
+  font-size: 18px !important;
+  width: 24px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.sidebar-label{
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.sidebar-item{
+  background: transparent !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 10px 12px !important;
+  margin: 2px 0 !important;
+  font-size: 13px !important;
+  color: var(--text) !important;
+  transition: var(--modern-transition) !important;
+  text-align: left !important;
+}
+
+.sidebar-item:hover{
+  background: rgba(99, 102, 241, 0.1) !important;
+  transform: translateX(4px) !important;
+}
+
+[dir="rtl"] .sidebar-item:hover{
+  transform: translateX(-4px) !important;
+}
+
+.sidebar-item.active{
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(139, 92, 246, 0.15) 100%) !important;
+  color: var(--modern-accent) !important;
+  font-weight: 600 !important;
+  border-left: 3px solid var(--modern-accent) !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.15) !important;
+}
+
+[dir="rtl"] .sidebar-item.active{
+  border-left: none !important;
+  border-right: 3px solid var(--modern-accent) !important;
+}
+
+/* ========== CARDS & KPI REDESIGN ========== */
+.kpi-card,
+.dashboard-panel,
+.card{
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06) !important;
+  transition: var(--modern-transition) !important;
+  padding: 20px !important;
+}
+
+body.theme-dark .kpi-card,
+body.theme-dark .dashboard-panel,
+body.theme-dark .card{
+  background: rgba(22, 27, 34, 0.9) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.kpi-card:hover,
+.dashboard-panel:hover,
+.card:hover{
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-2px) !important;
+}
+
+.kpi-label{
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  opacity: 0.7 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+}
+
+.kpi-value{
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  color: var(--text) !important;
+  margin-top: 4px !important;
+}
+
+.dashboard-panel-title{
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: var(--text) !important;
+  margin-bottom: 16px !important;
+}
+
+/* ========== BUTTONS REDESIGN ========== */
+.btn,
+button.btn{
+  border-radius: 10px !important;
+  padding: 10px 20px !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  transition: var(--modern-transition) !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+
+.btn-primary{
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3) !important;
+}
+
+.btn-primary:hover{
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4) !important;
+}
+
+.btn-outline{
+  background: transparent !important;
+  border: 1.5px solid rgba(99, 102, 241, 0.3) !important;
+  color: var(--modern-accent) !important;
+}
+
+.btn-outline:hover{
+  background: rgba(99, 102, 241, 0.1) !important;
+  border-color: var(--modern-accent) !important;
+}
+
+.quick-filter.active{
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(139, 92, 246, 0.15) 100%) !important;
+  border-color: var(--modern-accent) !important;
+  color: var(--modern-accent) !important;
+  font-weight: 600 !important;
+}
+
+/* ========== FORMS REDESIGN ========== */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea{
+  border: 1.5px solid rgba(0, 0, 0, 0.1) !important;
+  border-radius: 10px !important;
+  padding: 10px 14px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  transition: var(--modern-transition) !important;
+  font-size: 14px !important;
+}
+
+body.theme-dark input[type="text"],
+body.theme-dark input[type="number"],
+body.theme-dark input[type="date"],
+body.theme-dark input[type="time"],
+body.theme-dark select,
+body.theme-dark textarea{
+  background: rgba(22, 27, 34, 0.9) !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+select:focus,
+textarea:focus{
+  outline: none !important;
+  border-color: var(--modern-accent) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1) !important;
+  background: rgba(255, 255, 255, 1) !important;
+}
+
+body.theme-dark input[type="text"]:focus,
+body.theme-dark input[type="number"]:focus,
+body.theme-dark input[type="date"]:focus,
+body.theme-dark input[type="time"]:focus,
+body.theme-dark select:focus,
+body.theme-dark textarea:focus{
+  background: rgba(22, 27, 34, 1) !important;
+}
+
+.field label{
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: var(--text) !important;
+  margin-bottom: 6px !important;
+  display: block !important;
+}
+
+/* ========== TABLES REDESIGN ========== */
+table{
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+body.theme-dark table{
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+thead{
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%) !important;
+}
+
+thead th{
+  padding: 14px 16px !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  color: var(--text) !important;
+  border-bottom: 2px solid rgba(99, 102, 241, 0.2) !important;
+}
+
+tbody tr{
+  transition: var(--modern-transition) !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+body.theme-dark tbody tr{
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+tbody tr:nth-child(even){
+  background: rgba(99, 102, 241, 0.03) !important;
+}
+
+tbody tr:hover{
+  background: rgba(99, 102, 241, 0.08) !important;
+  transform: scale(1.01) !important;
+}
+
+tbody td{
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+}
+
+/* ========== SUBTABS REDESIGN ========== */
+.subtabs{
+  background: rgba(99, 102, 241, 0.08) !important;
+  border-radius: 10px !important;
+  padding: 4px !important;
+  border: 1px solid rgba(99, 102, 241, 0.15) !important;
+}
+
+.subtab-btn{
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+  transition: var(--modern-transition) !important;
+}
+
+.subtab-btn.active{
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3) !important;
+}
+
+/* ========== TOAST REDESIGN ========== */
+.toast{
+  background: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(20px) !important;
+  color: white !important;
+  border-radius: 12px !important;
+  padding: 12px 20px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+  font-size: 14px !important;
+}
+
+/* ========== APP BODY ========== */
+.app-body{
+  background: var(--bg) !important;
+  padding: 24px !important;
+}
+
+.app-main{
+  background: transparent !important;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px){
+  /* ========== SINGLE PAGE VISIBILITY ENFORCEMENT (MOBILE) ========== */
+  .page,
+  .app-page {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+    left: -9999px !important;
+    opacity: 0 !important;
+  }
+  
+  .page.active,
+  .app-page.active {
+    display: block !important;
+    visibility: visible !important;
+    height: auto !important;
+    overflow: visible !important;
+    position: relative !important;
+    left: auto !important;
+    opacity: 1 !important;
+  }
+  
+  /* Force hide all non-active pages */
+  .page:not(.active),
+  .app-page:not(.active) {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+    left: -9999px !important;
+    opacity: 0 !important;
+  }
+
+  /* ========== FIX .app-body FLEX LAYOUT ========== */
+  .app-body {
+    display: block !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+  }
+
+  /* ========== MOBILE DASHBOARD LAYOUT (<= 480px) ========== */
+  @media (max-width: 480px) {
+    /* Dashboard Page Container */
+    #page-dashboard .page-inner {
+      padding: 12px !important;
+    }
+
+    /* ========== COMPACT TOOLBAR CARD ========== */
+    .dashboard-filters {
+      padding: 12px !important;
+      margin-bottom: 12px !important;
+      overflow: hidden !important;
+      box-sizing: border-box !important;
+      max-width: 100% !important;
+    }
+
+    .dashboard-filter-header {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+      margin-bottom: 12px !important;
+      align-items: flex-start !important;
+    }
+
+    .dashboard-filter-header > div:first-child {
+      width: 100% !important;
+    }
+
+    .filter-title {
+      font-size: 16px !important;
+      margin: 0 0 4px 0 !important;
+    }
+
+    .filter-subtitle {
+      font-size: 12px !important;
+      margin: 0 !important;
+    }
+
+    .header-actions {
+      width: 100% !important;
+      margin-top: 8px !important;
+    }
+
+    .btn-print-page {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 10px 16px !important;
+      font-size: 14px !important;
+      box-sizing: border-box !important;
+    }
+
+    /* ========== DATE RANGE CONTROLS ========== */
+    .dashboard-filter-controls {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 10px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    .dashboard-filter-controls .field {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      box-sizing: border-box !important;
+    }
+
+    .dashboard-filter-controls .field label {
+      font-size: 12px !important;
+      margin-bottom: 6px !important;
+      display: block !important;
+    }
+
+    .dashboard-filter-controls .field input,
+    .dashboard-filter-controls .field select {
+      width: 100% !important;
+      max-width: 100% !important;
+      padding: 10px 12px !important;
+      font-size: 14px !important;
+      box-sizing: border-box !important;
+      -webkit-appearance: none !important;
+      appearance: none !important;
+    }
+
+    /* Date inputs in 2-column grid */
+    .dashboard-filter-controls > .field:nth-child(1),
+    .dashboard-filter-controls > .field:nth-child(2) {
+      display: inline-block !important;
+      width: calc(50% - 5px) !important;
+      vertical-align: top !important;
+    }
+
+    [dir="rtl"] .dashboard-filter-controls > .field:nth-child(1) {
+      margin-left: 5px !important;
+      margin-right: 0 !important;
+    }
+
+    [dir="rtl"] .dashboard-filter-controls > .field:nth-child(2) {
+      margin-right: 5px !important;
+      margin-left: 0 !important;
+    }
+
+    /* Stack date inputs at very narrow screens */
+    @media (max-width: 360px) {
+      .dashboard-filter-controls > .field:nth-child(1),
+      .dashboard-filter-controls > .field:nth-child(2) {
+        width: 100% !important;
+        display: block !important;
+        margin: 0 0 10px 0 !important;
+      }
+    }
+
+    /* ========== QUICK FILTERS (SEGMENTED CONTROL) ========== */
+    .filter-actions {
+      display: flex !important;
+      gap: 8px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch !important;
+      padding-bottom: 4px !important;
+      margin-top: 4px !important;
+      box-sizing: border-box !important;
+    }
+
+    .filter-actions::-webkit-scrollbar {
+      height: 2px !important;
+    }
+
+    .filter-actions .quick-filter {
+      flex: 1 !important;
+      min-width: 80px !important;
+      padding: 8px 12px !important;
+      font-size: 12px !important;
+      white-space: nowrap !important;
+      box-sizing: border-box !important;
+    }
+
+    /* ========== KPI CARDS GRID (2 PER ROW) ========== */
+    .dashboard-kpi-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 10px !important;
+      margin-bottom: 12px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    .kpi-card {
+      padding: 12px !important;
+      min-height: auto !important;
+      height: auto !important;
+      margin: 0 !important;
+      box-sizing: border-box !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 6px !important;
+    }
+
+    .kpi-header {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      margin-bottom: 4px !important;
+    }
+
+    .kpi-label {
+      font-size: 11px !important;
+      line-height: 1.2 !important;
+      margin: 0 !important;
+    }
+
+    .kpi-icon {
+      font-size: 16px !important;
+      flex-shrink: 0 !important;
+    }
+
+    .kpi-value {
+      font-size: 18px !important;
+      font-weight: 700 !important;
+      text-align: center !important;
+      line-height: 1.2 !important;
+      margin: 0 !important;
+    }
+
+    [dir="rtl"] .kpi-card {
+      text-align: right !important;
+    }
+
+    [dir="rtl"] .kpi-value {
+      text-align: center !important;
+    }
+
+    /* ========== DASHBOARD GRID (SINGLE COLUMN) ========== */
+    .dashboard-grid {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 12px !important;
+      margin-bottom: 12px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    .dashboard-grid > * {
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    /* ========== SECTION BOXES ========== */
+    .section-box {
+      padding: 12px !important;
+      margin-bottom: 12px !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    .section-title {
+      font-size: 14px !important;
+      font-weight: 600 !important;
+      margin-bottom: 10px !important;
+      padding-bottom: 8px !important;
+      border-bottom: 1px solid var(--border, #e5e7eb) !important;
+    }
+
+    /* ========== REDUCE SPACING ========== */
+    .page-inner {
+      padding: 12px !important;
+    }
+
+    .dashboard-panel {
+      padding: 12px !important;
+      margin-bottom: 12px !important;
+      min-height: auto !important;
+      height: auto !important;
+    }
+
+    /* ========== PREVENT OVERFLOW ========== */
+    #page-dashboard * {
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    #page-dashboard input,
+    #page-dashboard select,
+    #page-dashboard button,
+    #page-dashboard .btn {
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+
+    /* Tables */
+    .table-responsive {
+      overflow-x: auto !important;
+      -webkit-overflow-scrolling: touch !important;
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+
+    /* ========== REMOVE EXCESSIVE SPACING ========== */
+    .dashboard-filter-header,
+    .dashboard-filter-controls,
+    .filter-actions {
+      margin: 0 !important;
+    }
+
+    .dashboard-filter-controls .field {
+      margin-bottom: 10px !important;
+    }
+
+    .dashboard-filter-controls .field:last-child {
+      margin-bottom: 0 !important;
+    }
+  }
+
+  [dir="rtl"] .app-body {
+    flex-direction: column !important;
+  }
+
+  /* ========== SIDEBAR OFF-CANVAS ========== */
+  .app-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    right: 0 !important;
+    left: auto !important;
+    width: min(82vw, 320px) !important;
+    z-index: 2000 !important;
+    transform: translateX(100%) !important;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: -2px 0 16px rgba(0,0,0,0.15) !important;
+  }
+
+  [dir="ltr"] .app-sidebar {
+    left: 0 !important;
+    right: auto !important;
+    transform: translateX(-100%) !important;
+  }
+
+  /* Sidebar open state */
+  body.sidebar-open .app-sidebar {
+    transform: translateX(0) !important;
+  }
+
+  /* Sidebar does NOT participate in layout */
+  .app-sidebar {
+    order: unset !important;
+  }
+
+  /* ========== SIDEBAR OVERLAY (BACKDROP) ========== */
+  .sidebar-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background: rgba(0,0,0,0.5) !important;
+    z-index: 1999 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity 0.3s !important;
+  }
+
+  body.sidebar-open .sidebar-overlay {
+    opacity: 1 !important;
+    pointer-events: all !important;
+  }
+
+  /* ========== MAIN CONTENT FULL WIDTH ========== */
+  .app-main {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    order: unset !important;
+  }
+
+  [dir="rtl"] .app-main {
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+  
+  .app-header{
+    height: 60px !important;
+    padding: 0 12px !important;
+  }
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeIn{
+  from{ opacity: 0; transform: translateY(10px); }
+  to{ opacity: 1; transform: translateY(0); }
+}
+
+.page{
+  animation: fadeIn 0.3s ease-out !important;
+}
+
+/* ========== SCROLLBAR ========== */
+::-webkit-scrollbar{
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track{
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: rgba(99, 102, 241, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: rgba(99, 102, 241, 0.5);
+}
+
+body.theme-dark ::-webkit-scrollbar-track{
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.theme-dark ::-webkit-scrollbar-thumb{
+  background: rgba(99, 102, 241, 0.4);
+}
+
